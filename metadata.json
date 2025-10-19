@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Generator",
+  "description": "An AI-powered application to generate and refine professional resumes. Users can input their details, generate a resume with Gemini, and then 'humanize' the text for a more personal touch.",
+  "requestFramePermissions": []
+}
